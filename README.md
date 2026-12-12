@@ -31,3 +31,4 @@ React and TypeScript separate navigation, presentation, and operations on sample
 [Contribuir / Contributing](CONTRIBUTING.md) · [Seguridad / Security](SECURITY.md) · [Hoja de ruta / Roadmap](ROADMAP.md) · [MIT](LICENSE)
 
 [Licencias de terceros / Third-party notices](public/THIRD-PARTY-NOTICES.txt)
+apice-open-source
